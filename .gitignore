@@ -1,0 +1,44 @@
+# Build folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# User-specific settings
+*.suo
+*.user
+*.userprefs
+*.lnk
+*.log
+*.vs/
+.vscode/
+
+# Visual Studio project files
+*.VC.db
+*.VC.opendb
+*.sln
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.tmp
+
+# Crash reports
+*.dmp
+
+# Unreal build tool files
+*.xcodeproj
+*.xcworkspace
+*.xcconfig
+*.idea/
+
+# Ignore Rider IDE project files
+.idea/
+
+# Ignore optional config overrides
+Config/DefaultEditorPerProjectUserSettings.ini
+Config/DefaultEditor.ini
